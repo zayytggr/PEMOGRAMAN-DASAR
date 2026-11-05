@@ -9,7 +9,7 @@ package tugasclassroom;
  * @author DELL
  */
 public class latihanMethod8 {
-      static int jumlahDeret(int n) {
+    public  static int jumlahDeret(int n) {
         if (n == 0) {
             return 0;
         }
@@ -18,7 +18,7 @@ public class latihanMethod8 {
     }
 
     // Method menggunakan perulangan
-    static int jumlahDeretPerulangan(int n) {
+   public static int jumlahDeretPerulangan(int n) {
         int jumlah = 0;
 
         for (int i = 1; i <= n; i++) {

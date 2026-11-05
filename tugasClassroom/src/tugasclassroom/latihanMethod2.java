@@ -1,13 +1,7 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
+
 package tugasclassroom;
 import java.util.Scanner;
-/**
- *
- * @author DELL
- */
+
 public class latihanMethod2 {
     static double konversiCelsiusKeFahrenheit(double c) {
         return (c * 9 / 5) + 32;

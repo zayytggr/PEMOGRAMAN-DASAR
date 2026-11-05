@@ -9,12 +9,12 @@ import java.util.Scanner;
  * @author DELL
  */
 public class latihanMethod11 {
-     static Scanner input = new Scanner(System.in);
-    static String nama;
-    static double tugas, uts, uas;
+    public static Scanner input = new Scanner(System.in);
+    public static String nama;
+    public static double tugas, uts, uas;
 
     // Method 1: Input data mahasiswa
-    static void inputNilai() {
+   public static void inputNilai() {
         System.out.print("Nama mahasiswa: ");
         nama = input.nextLine();
 
@@ -29,7 +29,7 @@ public class latihanMethod11 {
     }
 
     // Method 2: Menghitung nilai akhir
-    static double hitungNilaiAkhir() {
+   public static double hitungNilaiAkhir() {
         return (tugas * 0.3) + (uts * 0.3) + (uas * 0.4);
     }
 
