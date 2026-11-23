@@ -1,7 +1,5 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
+//Nama : Ahmad Zayyan Widyadhana
+//Nim : 09020626044
 package praktikumcrud;
 import java.sql.Connection;
 import java.sql.DriverManager;
